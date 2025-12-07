@@ -1,0 +1,8 @@
+{
+  "name": "Cibermedida E-Learning LMS",
+  "description": "Una plataforma de aprendizaje moderna especializada en Ciberseguridad e IA, con un asistente de estudio Gemini, gestión de cursos y una comunidad interactiva.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
